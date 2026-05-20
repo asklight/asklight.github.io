@@ -1,0 +1,12 @@
+services:
+  qexo:
+    image: abudulin/qexo:latest
+    container_name: qexo
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./qexo/db:/app/db
+    environment:
+      TIMEOUT: "600"
+      DOMAINS: '["localhost","127.0.0.1"]'
