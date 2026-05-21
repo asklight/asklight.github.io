@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">在焦虑和快乐之间</title>
+  <desc id="desc">一张关于升学、就业、焦虑与平淡生活的抽象插图。</desc>
+  <rect width="1200" height="675" fill="#f5f7fb"/>
+  <rect x="0" y="455" width="1200" height="220" fill="#e8efe6"/>
+  <path d="M0 471 C180 426 295 501 458 461 C626 419 748 444 893 473 C1020 498 1110 457 1200 432 L1200 675 L0 675 Z" fill="#d9e5d6"/>
+  <path d="M146 436 C229 341 330 337 403 436" fill="none" stroke="#475569" stroke-width="18" stroke-linecap="round"/>
+  <path d="M797 436 C877 347 990 341 1064 436" fill="none" stroke="#475569" stroke-width="18" stroke-linecap="round"/>
+  <path d="M410 436 C500 304 699 302 790 436" fill="none" stroke="#d97706" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="203" cy="392" r="32" fill="#ffffff" stroke="#475569" stroke-width="10"/>
+  <circle cx="1007" cy="392" r="32" fill="#ffffff" stroke="#475569" stroke-width="10"/>
+  <circle cx="600" cy="341" r="38" fill="#ffffff" stroke="#d97706" stroke-width="10"/>
+  <rect x="223" y="506" width="170" height="34" rx="17" fill="#ffffff"/>
+  <rect x="807" y="506" width="170" height="34" rx="17" fill="#ffffff"/>
+  <rect x="501" y="500" width="198" height="40" rx="20" fill="#ffffff"/>
+  <text x="308" y="530" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#334155">升学</text>
+  <text x="600" y="528" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#9a3412">当下</text>
+  <text x="892" y="530" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#334155">就业</text>
+  <path d="M554 220 C586 188 625 188 656 220 C685 250 684 294 654 323 C623 353 584 353 553 323 C523 294 524 250 554 220 Z" fill="#fef3c7" stroke="#d97706" stroke-width="8"/>
+  <path d="M600 214 L600 330" stroke="#d97706" stroke-width="8" stroke-linecap="round"/>
+  <path d="M541 272 L659 272" stroke="#d97706" stroke-width="8" stroke-linecap="round"/>
+  <text x="600" y="116" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="700" fill="#1f2937">在焦虑和快乐之间</text>
+  <text x="600" y="165" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#475569">把努力放在手边，把生活还给自己</text>
+</svg>
